@@ -4,11 +4,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Third-year+Computer+Engineering+%40+SFIT%2C+Mumbai;HTML+%7C+CSS+%7C+JavaScript+%7C+React.js;UI%2FUX+%26+Graphic+Design+(Canva);Building+faster+with+AI+tools;Open+to+internships+%F0%9F%9A%80" alt="Typing intro" />
 </p>
-
-<p align="center">
-  <a href="https://github.com/Tech-DSRathore"><img src="https://komarev.com/ghpvc/?username=Tech-DSRathore&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" /></a>
-</p>
-
 ---
 
 ### 🙋‍♂️ About me
@@ -35,7 +30,6 @@
 | ❤️ **[LifeLink Blood Connect](https://github.com/Tech-DSRathore/lifelink-blood-connect)** | Blood-donation web app to connect donors and requesters, with user login and a live database. | React · Supabase · Vercel |
 | 📝 **iNotebook** | Secure cloud notes app with JWT authentication. Extended beyond the base design with features such as marking notes as *important*. | MongoDB · Express · React · Node.js · JWT |
 | 📰 **NewsForest** | News reader app fetching live headlines by category, built with React class components. | React · NewsAPI |
-| 🏢 **Firm website rebuild** | Modern, interactive, responsive website for a Chartered Accountancy firm, with a database-backed backend. | Next.js · TypeScript · Tailwind CSS · Vercel |
 | ✍️ **TextEnhancer** | Text-manipulation utility with dark mode, word/character count and formatting tools. | React · Bootstrap |
 
 > ✅ Every project is version-controlled on GitHub and built step by step — I write my own code.
